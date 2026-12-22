@@ -6,7 +6,7 @@ description: Pólis.
 <aside class="asahi-infobox" aria-label="Ficha da entidade">
   <div class="asahi-infobox__header">
     <p class="asahi-infobox__title">Liga de Delos</p>
-    <p class="asahi-infobox__motto">“Sob o sol e a pedra, a lei permanece.”</p>
+    <p class="asahi-infobox__motto">“Ἀθηναίων ἐλευθερία.”</p>
   </div>
   <div class="asahi-infobox__media">
     <figure>
@@ -22,6 +22,7 @@ description: Pólis.
       <tr><th>Língua</th><td>Comum / Grego antigo</td></tr>
       <tr><th>População</th><td>7</td></tr>
       <tr><th>Governo</th><td>Confederação Mercantil</td></tr>
+       <tr><th>Patrono</th><td>Atena</td></tr>
     </tbody>
   </table>
 </aside>
