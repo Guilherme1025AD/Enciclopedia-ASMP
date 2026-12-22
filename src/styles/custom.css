@@ -1,0 +1,322 @@
+/* ==========================================================================
+   Enciclopédia ASAHI — Tema editorial (src/styles/custom.css)
+   Base: Astro Starlight (preserva busca, sidebar e rotas nativas)
+   ========================================================================== */
+
+:root {
+  /* Tipografia editorial sóbria */
+  --sl-font: Arial, Helvetica, sans-serif;
+  --sl-font-system: Arial, Helvetica, sans-serif;
+
+  /* Paleta: bege claro, texto preto, destaque em vermelho escuro */
+  --asahi-bg: #f6f1e7;
+  --asahi-header-bg: #fbf8f2;
+  --asahi-surface: #ffffff;
+  --asahi-ink: #111111;
+  --asahi-muted: #4a453f;
+  --asahi-crimson: #7a1c1c;
+  --asahi-crimson-soft: #f2e4e4;
+  --asahi-border: #cfc4b0;
+
+  /* Mapeamento para variáveis do Starlight */
+  --sl-color-bg: var(--asahi-bg);
+  --sl-color-bg-nav: var(--asahi-header-bg);
+  --sl-color-bg-sidebar: #f1ebe0;
+  --sl-color-text: var(--asahi-ink);
+  --sl-color-text-accent: var(--asahi-crimson);
+  --sl-color-accent: var(--asahi-crimson);
+  --sl-color-accent-high: #541111;
+  --sl-color-accent-low: var(--asahi-crimson-soft);
+  --sl-color-hairline: var(--asahi-border);
+  --sl-color-hairline-light: #dfd6c5;
+
+  /* Sem sombras pesadas */
+  --sl-shadow-sm: none;
+  --sl-shadow-md: none;
+  --sl-shadow-lg: none;
+}
+
+/* Força aparência editorial clara consistente (evita inversão inesperada) */
+:root[data-theme='dark'],
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: var(--asahi-bg);
+  color: var(--asahi-ink);
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Cabeçalho simples, sem moldura na logo */
+header.header {
+  background-color: var(--asahi-header-bg);
+  border-bottom: 1px solid var(--asahi-border);
+}
+
+.site-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--asahi-crimson);
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.site-title img,
+header img {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  object-fit: contain;
+}
+
+/* Título principal em vermelho escuro */
+h1,
+#\_top {
+  color: var(--asahi-crimson);
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+}
+
+/* Navegação lateral: hover discreto e estado ativo claro */
+nav.sidebar a {
+  color: var(--asahi-ink);
+  border-radius: 3px;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+nav.sidebar a:hover {
+  background-color: var(--asahi-crimson-soft);
+  color: var(--asahi-crimson);
+}
+
+nav.sidebar a[aria-current='page'] {
+  background-color: var(--asahi-crimson-soft);
+  color: var(--asahi-crimson);
+  font-weight: 700;
+  border-left: 3px solid var(--asahi-crimson);
+}
+
+/* Área central de conteúdo */
+.sl-markdown-content {
+  color: var(--asahi-ink);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.sl-markdown-content::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Cartão informativo (Infobox estilo enciclopédia) */
+.asahi-infobox {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 340px;
+  margin: 1.25rem auto;
+  background-color: var(--asahi-surface);
+  border: 1px solid var(--asahi-border);
+  color: var(--asahi-ink);
+  font-size: 0.92rem;
+}
+
+.asahi-infobox__header {
+  order: 1;
+  background-color: var(--asahi-crimson);
+  color: #ffffff;
+  padding: 0.65rem 0.85rem;
+  text-align: center;
+  border-bottom: 1px solid var(--asahi-border);
+}
+
+.asahi-infobox__title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.asahi-infobox__motto {
+  margin: 0.25rem 0 0;
+  font-size: 0.84rem;
+  font-style: italic;
+  color: #f6e8e8;
+}
+
+.asahi-infobox__media {
+  order: 2;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+  padding: 0.65rem;
+  background-color: var(--asahi-header-bg);
+  border-bottom: 1px solid var(--asahi-border);
+}
+
+.asahi-infobox__media figure {
+  margin: 0;
+  text-align: center;
+}
+
+.asahi-infobox__media img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid var(--asahi-border);
+}
+
+.asahi-infobox__media figcaption {
+  margin-top: 0.25rem;
+  font-size: 0.78rem;
+  color: var(--asahi-muted);
+}
+
+.asahi-infobox__rows {
+  order: 3;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.asahi-infobox__rows th,
+.asahi-infobox__rows td {
+  padding: 0.45rem 0.65rem;
+  border-bottom: 1px solid var(--sl-color-hairline-light);
+  vertical-align: top;
+  text-align: left;
+}
+
+.asahi-infobox__rows th {
+  width: 40%;
+  color: var(--asahi-crimson);
+  font-weight: 700;
+  background-color: #faf6ee;
+}
+
+.asahi-infobox__rows tr:last-child th,
+.asahi-infobox__rows tr:last-child td {
+  border-bottom: none;
+}
+
+/* Desktop: cartão à direita do texto principal, mantendo leitura centralizada */
+@media (min-width: 72rem) {
+  .sl-container {
+    max-width: 72rem;
+  }
+
+  .asahi-infobox {
+    float: right;
+    width: 285px;
+    margin: 0.25rem 0 1.25rem 1.75rem;
+  }
+}
+
+/* Celular: coluna única e cartão centralizado sem estourar largura */
+@media (max-width: 48rem) {
+  .asahi-infobox {
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 1rem auto;
+  }
+}
+:root {
+  /* Diminui a largura da barra lateral esquerda (o padrão do Starlight é ~18.75rem / 300px) */
+  --sl-sidebar-width: 15.5rem;
+
+  /* Opcional: deixa a coluna do conteúdo um pouco mais larga */
+  --sl-content-width: 52rem;
+
+  /* Mais presença para o cartão informativo na direita */
+}
+/* Mais presença para o cartão informativo na direita */
+.asahi-infobox {
+  /* Aumenta a largura de forma controlada (ideal: entre 300px e 330px) */
+  width: 300px;
+  max-width: 100%;
+  font-size: 0.95rem;
+  border: 1.5px solid #c8baa3;
+  box-shadow: 0 4px 12px rgba(17, 17, 17, 0.08);
+}
+
+/* Cabeçalho carmesim um pouco mais imponente */
+.asahi-infobox__header {
+  padding: 0.85rem 1rem;
+}
+
+.asahi-infobox__title {
+  font-size: 1.15rem;
+  letter-spacing: 0.02em;
+}
+
+/* Área da imagem com mais respiro */
+.asahi-infobox__media {
+  padding: 0.85rem;
+}
+
+.asahi-infobox__media img {
+  width: auto;
+  max-width: 100%;
+  max-height: 220px;
+  height: auto;
+  object-fit: contain;
+}
+/* Linhas da tabela um pouco mais espaçadas */
+.asahi-infobox__rows th,
+.asahi-infobox__rows td {
+  padding: 0.55rem 0.75rem;
+}
+
+/* Mantém centralizado e proporcional no celular */
+@media (max-width: 768px) {
+  .asahi-infobox {
+    width: 100%;
+    max-width: 360px;
+    float: none;
+    margin: 0 auto 1.5rem auto;
+  }
+}
+.asahi-infobox__title {
+  font-size: 1.15rem;
+  letter-spacing: 0.02em;
+  text-decoration: underline;
+  text-underline-offset: 3px; /* afasta um pouquinho o risco da letra */
+}
+
+/* Subtópicos embaixo com respiro equilibrado, sem buraco gigante */
+.asahi-secoes {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--asahi-border);
+}
+
+.asahi-secoes h2 {
+  margin-top: 1.6rem;
+  margin-bottom: 0.65rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--sl-color-hairline-light);
+  color: var(--asahi-crimson);
+}
+
+.asahi-secoes h2:first-child {
+  margin-top: 0;
+}
+
+.asahi-secoes h3 {
+  margin-top: 1.15rem;
+  margin-bottom: 0.45rem;
+  color: var(--asahi-ink);
+}
+
+.asahi-secoes p {
+  margin-bottom: 0.85rem;
+}
