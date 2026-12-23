@@ -27,15 +27,17 @@ description: Pólis.
   </table>
 </aside>
 
-Aqui você escreve a história, geografia, leis e curiosidades da pólis. No computador, o texto vai contornar o cartão informativo pela esquerda; no celular, o cartão fica centralizado no topo.
+Os Minoicos são uma civilização fundada pelo Rei Minos, que fixou sua capital em Knossos. Tendo natureza nas ilhas do Egeu, O Rei adota uma política expansionista e independente em relação ao continente, fazendo pouca questão de manter laços próximos com outras Pólis.
 
 <div class="asahi-secoes">
 
 ## História
-Texto da história aqui.
-
+A civilização foi fundada pelo Rei Minos no ano I, e reuniu diversos vagantes que ainda não estavam numa Pólis. Este crescimento rápido fez dos Minoicos a terceira maior Pólis do servidor, sendo superada apenas por [Atenas](/paises/atenas/) e [Esparta](/paises/esparta/).
 ## Localização
-
+Se localizam em Creta, com planos de expansão ao longo das ilhas Egeias.
+## Sociedade
+ O governo é composto por uma rede de cidades semi-autônomas, que possuem certa liberdade desde que sigam o Rei e cumpram suas obrigações gerais. A economia local gira entorno da produção e comércio de animais, azeite e cobre.
 ## Diplomacia
+Os minoicos parecem pouco se importar em alianças e relações diplomáticas complexas no momento, assemelhando-se a um isolamento.
 
 </div>

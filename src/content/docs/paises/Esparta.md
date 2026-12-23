@@ -27,15 +27,17 @@ description: Pólis.
   </table>
 </aside>
 
-Aqui você escreve a história, geografia, leis e curiosidades da pólis. No computador, o texto vai contornar o cartão informativo pela esquerda; no celular, o cartão fica centralizado no topo.
+Esparta é a segunda maior Pólis do servidor, fundada por [Michel](/pessoas/michel/) e administrada por ele e Gabriel. A cidade possui orientação beligerante e autocrática, onde a força e o militarismo são elemento chave da cultura local, com a Pólis cultuando o Deus da Guerra, Ares.
 
 <div class="asahi-secoes">
 
 ## História
-Texto da história aqui.
+Foi fundada por Michel, que rapidamente reuniu diversos de seus contatos para povoar a região. Assim, conseguiu formar uma Pólis capaz de desenvolver-se em pouco tempo, e manter um exército forte.
 
 ## Localização
-
+Situa-se no Peloponeso.
+## Sociedade
+As leis locais empregam frequentemente os duelos para determinar o lado considerado certo em um conflito. Deste modo, a força é o elemento predominante das leis e da sociedade local. Esparta é comandada por dois soberanos no regime conhecido como Diarquia.
 ## Diplomacia
-
+Possui relações tensas com [Delos](/paises/atenas/), protagonizando a maior rivalidade do servidor até o momento. A tensão pode escalar em breve. Não possuem alianças com o restante do servidor até o momento.
 </div>

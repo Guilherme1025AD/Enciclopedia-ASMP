@@ -27,15 +27,17 @@ description: Pólis.
   </table>
 </aside>
 
-Aqui você escreve a história, geografia, leis e curiosidades da pólis. No computador, o texto vai contornar o cartão informativo pela esquerda; no celular, o cartão fica centralizado no topo.
+Asphodelia é uma pequena Pólis localizada na Ásia Menor. A Pólis localiza-se em Mileto, na Jônia, e conta com um habitante.
 
 <div class="asahi-secoes">
 
 ## História
-Texto da história aqui.
+-
 
 ## Localização
-
+-
+## Sociedade
+-
 ## Diplomacia
 
 </div>

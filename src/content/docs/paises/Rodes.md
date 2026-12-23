@@ -27,15 +27,16 @@ description: Pólis.
   </table>
 </aside>
 
-Aqui você escreve a história, geografia, leis e curiosidades da pólis. No computador, o texto vai contornar o cartão informativo pela esquerda; no celular, o cartão fica centralizado no topo.
+ Rodes é uma isolada Pólis grega localizada na ilha de mesmo nome. Foi fundada por Amanda, que administra a região sozinha. 
 
 <div class="asahi-secoes">
 
 ## História
-Texto da história aqui.
-
+-
 ## Localização
-
+-
+## Sociedade
+-
 ## Diplomacia
-
+-
 </div>

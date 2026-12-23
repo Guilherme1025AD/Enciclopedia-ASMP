@@ -27,15 +27,19 @@ description: Pólis.
   </table>
 </aside>
 
-Aqui você escreve a história, geografia, leis e curiosidades da pólis. No computador, o texto vai contornar o cartão informativo pela esquerda; no celular, o cartão fica centralizado no topo.
+A Pólis de Smyrna foi fundada no ano I pelo seu atual líder, [Hermes Megistos](/pessoas/hermes/). Localizada na Ásia Menor, a cidade é uma das poucas do asmp a não estar localizada na Europa, e possui dois habitantes.
 
 <div class="asahi-secoes">
 
 ## História
-Texto da história aqui.
+Foi fundada por Hermes Megistros no ano I, que conseguiu reunir sua dupla para habitarem a cidade e reinvindicar regiões próximas.
 
 ## Localização
+Situa-se em Smyrna, costa oeste da Anatólia.
 
+## Sociedade
+A cidade possui um apreço especial pelo comércio, com a hospitalidade e respeito aos comerciantes sendo um fator importante de sua cultura. Sua economia produz principalmente madeira e cana-de-açúcar. Seu líder, Hermes, é também o comandante máximo da Pólis.
 ## Diplomacia
+Mantém uma neutralidade até o momento, sem acordos relevantes.
 
 </div>

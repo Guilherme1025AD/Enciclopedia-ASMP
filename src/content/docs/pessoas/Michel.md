@@ -18,6 +18,7 @@ description: Personagem.
       <tr><th>Nome:</th><td>Michel</td></tr>
       <tr><th>Idade</th><td>45</td></tr>
       <tr><th>Polis</th><td>Esparta</td></tr>
+      <tr><th>Cônjuge</th><td>N/A</td></tr>
       <tr><th>Divindade Cultuada</th><td>Ares</td></tr>
       <tr><th>Ocupação</th><td>Rei</td></tr>
       <tr><th>Virtude Principal</th><td>PVP</td></tr>
@@ -25,17 +26,16 @@ description: Personagem.
   </table>
 </aside>
 
-<p> Michel é o atual líder de Esparta, importante Polis grega.O Rei é também o fundador da Pólis e reuniu seus companheiros para formarem uma Polis poderosa, sendo a segunda mais populosa até o momento.</p> 
-<br>
-<p>Michel se dedica principalmente na organização de seu reino e no pvp, que considera sua maior virtude, e declarou-se um seguidor do Deus da Guerra Ares.</p>
-
+<p>Michel é o Fundador e Rei da Pólis de <a href="/paises/esparta/">Esparta</a>, a segunda maior pólis do ASMP. Nasceu na cidade e é conhecido por dividir seu foco entre a administração da Pólis e pelo seu grande ímpeto militar, sendo o Rei um ávido seguidor de Ares.</p>
 <div class="asahi-secoes">
 
 ## História
-Texto da história aqui.
+Nasceu em Esparta, no Peloponeso. Sendo um grande guerreiro local, conseguiu destaque na região. Aos 45 anos, fundou Esparta, reunindo rapidamente uma grande população.
 
 ## Feitos
-
+Fundou [Esparta](/paises/esparta/).
+## Personalidade
+O espartano é conhecido por seu apreço pelo militarismo, se destacando pela bravura e pelo amor ao combate, seguindo os preceitos de Ares.
 ## Rivalidades
-
+Possui uma rivalidade indireta com [Sólon](/pessoas/solon/), de [Delos](/paises/atenas/), devido às tensões entre ambas as Pólis.
 </div>

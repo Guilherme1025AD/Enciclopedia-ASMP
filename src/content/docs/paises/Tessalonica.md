@@ -27,15 +27,16 @@ description: Pólis.
   </table>
 </aside>
 
-Aqui você escreve a história, geografia, leis e curiosidades da pólis. No computador, o texto vai contornar o cartão informativo pela esquerda; no celular, o cartão fica centralizado no topo.
-
+Tessalonica é uma pequena Pólis situada no norte da Grécia. Foi fundada por Paulo no ano I.
 <div class="asahi-secoes">
 
 ## História
-Texto da história aqui.
+-
 
 ## Localização
-
+-
+## Sociedade
+-
 ## Diplomacia
 
 </div>
