@@ -2,53 +2,79 @@
 ---
 <div id="asahi-server-copy">
   <div class="box">
-    <span><strong>IP:</strong> <code>asahismp.bed.net.br</code></span>
+    <span class="label"><strong>IP:</strong> <code class="val">asahismp.bed.net.br</code></span>
     <button type="button" class="btn" data-copy="asahismp.bed.net.br">Copiar</button>
   </div>
 
   <div class="box">
-    <span><strong>Porta:</strong> <code>30030</code></span>
+    <span class="label"><strong>Porta:</strong> <code class="val">30030</code></span>
     <button type="button" class="btn" data-copy="30030">Copiar</button>
   </div>
 </div>
 
 <style is:global>
   #asahi-server-copy {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.75rem;
-    margin: 1rem 0;
-    max-width: 42rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin: 0.9rem 0;
+    align-items: stretch;
   }
 
   #asahi-server-copy .box {
-    display: flex;
+    display: inline-flex;
     align-items: center;
     justify-content: space-between;
-    gap: 0.6rem;
-    width: 100%;
+    gap: 0.65rem;
+    width: 17.5rem;
+    min-height: 2.35rem;
     box-sizing: border-box;
-    padding: 0.45rem 0.75rem;
+    padding: 0.3rem 0.55rem 0.3rem 0.7rem;
     border: 1px solid #c9b99b;
     border-radius: 6px;
     background: #f3ead8;
-    font-size: 0.95rem;
+    font-size: 0.9rem;
+    line-height: 1;
+  }
+
+  #asahi-server-copy .label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+  }
+
+  #asahi-server-copy .val {
+    margin: 0;
+    padding: 0.12rem 0.35rem;
+    background: transparent;
+    border-radius: 4px;
+    font-size: 0.86rem;
+    line-height: 1.2;
   }
 
   #asahi-server-copy .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 1.65rem;
+    padding: 0 0.6rem;
+    margin: 0;
     flex-shrink: 0;
     cursor: pointer;
-    padding: 0.2rem 0.55rem;
     border: 1px solid #7c1d1d;
     border-radius: 4px;
     background: #7c1d1d;
     color: #fff;
-    font-size: 0.8rem;
+    font-size: 0.78rem;
+    line-height: 1;
   }
 
   @media (max-width: 640px) {
-    #asahi-server-copy {
-      grid-template-columns: 1fr;
+    #asahi-server-copy .box {
+      width: 100%;
     }
   }
 </style>
