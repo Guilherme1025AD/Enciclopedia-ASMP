@@ -1,0 +1,55 @@
+---
+---
+<div class="server-copy-wrap">
+  <div class="server-copy-box">
+    <span><strong>IP:</strong> <code>asahismp.bed.net.br</code></span>
+    <button type="button" class="server-copy-btn" data-copy="asahismp.bed.net.br">Copiar</button>
+  </div>
+
+  <div class="server-copy-box">
+    <span><strong>Porta:</strong> <code>30030</code></span>
+    <button type="button" class="server-copy-btn" data-copy="30030">Copiar</button>
+  </div>
+</div>
+
+<style>
+  .server-copy-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 1rem 0;
+  }
+  .server-copy-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.45rem 0.75rem;
+    border: 1px solid #c9b99b;
+    border-radius: 6px;
+    background: #f3ead8;
+    font-size: 0.95rem;
+  }
+  .server-copy-btn {
+    cursor: pointer;
+    padding: 0.2rem 0.55rem;
+    border: 1px solid #7c1d1d;
+    border-radius: 4px;
+    background: #7c1d1d;
+    color: #fff;
+    font-size: 0.8rem;
+  }
+</style>
+
+<script>
+  document.querySelectorAll('.server-copy-btn').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const text = btn.getAttribute('data-copy');
+      if (!text) return;
+      await navigator.clipboard.writeText(text);
+      btn.textContent = 'Copiado!';
+      setTimeout(() => {
+        btn.textContent = 'Copiar';
+      }, 1500);
+    });
+  });
+</script>
