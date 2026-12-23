@@ -1,38 +1,41 @@
 ---
 ---
-<div class="server-copy-wrap">
-  <div class="server-copy-box">
+<div id="asahi-server-copy">
+  <div class="box">
     <span><strong>IP:</strong> <code>asahismp.bed.net.br</code></span>
-    <button type="button" class="server-copy-btn" data-copy="asahismp.bed.net.br">Copiar</button>
+    <button type="button" class="btn" data-copy="asahismp.bed.net.br">Copiar</button>
   </div>
 
-  <div class="server-copy-box">
+  <div class="box">
     <span><strong>Porta:</strong> <code>30030</code></span>
-    <button type="button" class="server-copy-btn" data-copy="30030">Copiar</button>
+    <button type="button" class="btn" data-copy="30030">Copiar</button>
   </div>
 </div>
 
-<style>
-  .server-copy-wrap {
-    display: flex;
-    flex-wrap: wrap;
+<style is:global>
+  #asahi-server-copy {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.75rem;
     margin: 1rem 0;
+    max-width: 42rem;
   }
-  .server-copy-box {
-    display: inline-flex;
+
+  #asahi-server-copy .box {
+    display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 0.75rem;
-    flex: 1 1 16rem;
-    max-width: 21rem;
+    gap: 0.6rem;
+    width: 100%;
+    box-sizing: border-box;
     padding: 0.45rem 0.75rem;
     border: 1px solid #c9b99b;
     border-radius: 6px;
     background: #f3ead8;
     font-size: 0.95rem;
   }
-  .server-copy-btn {
+
+  #asahi-server-copy .btn {
     flex-shrink: 0;
     cursor: pointer;
     padding: 0.2rem 0.55rem;
@@ -42,10 +45,16 @@
     color: #fff;
     font-size: 0.8rem;
   }
+
+  @media (max-width: 640px) {
+    #asahi-server-copy {
+      grid-template-columns: 1fr;
+    }
+  }
 </style>
 
 <script>
-  document.querySelectorAll('.server-copy-btn').forEach((btn) => {
+  document.querySelectorAll('#asahi-server-copy .btn').forEach((btn) => {
     btn.addEventListener('click', async () => {
       const text = btn.getAttribute('data-copy');
       if (!text) return;
