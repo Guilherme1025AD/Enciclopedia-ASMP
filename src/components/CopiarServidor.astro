@@ -22,7 +22,10 @@
   .server-copy-box {
     display: inline-flex;
     align-items: center;
-    gap: 0.6rem;
+    justify-content: space-between;
+    gap: 0.75rem;
+    flex: 1 1 16rem;
+    max-width: 21rem;
     padding: 0.45rem 0.75rem;
     border: 1px solid #c9b99b;
     border-radius: 6px;
@@ -30,6 +33,7 @@
     font-size: 0.95rem;
   }
   .server-copy-btn {
+    flex-shrink: 0;
     cursor: pointer;
     padding: 0.2rem 0.55rem;
     border: 1px solid #7c1d1d;
