@@ -9,7 +9,7 @@ description: Personagem.
   </div>
   <div class="asahi-infobox__media">
     <figure>
-      <img src="/Michel.png" alt="Skin de Michel" />
+      <img src="/Michel.jpg" alt="Skin de Michel" />
       <figcaption>Retrato</figcaption>
     </figure>
   </div>

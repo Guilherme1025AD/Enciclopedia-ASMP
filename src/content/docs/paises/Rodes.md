@@ -32,9 +32,9 @@ description: Pólis.
 <div class="asahi-secoes">
 
 ## História
--
+ Foi criada por Amanda, após sua fuga da Cária e isolamento.
 ## Localização
--
+ Ilha de Rodes.
 ## Sociedade
 -
 ## Diplomacia
